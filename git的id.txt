@@ -1,0 +1,5 @@
+长ID:a363b33b94232c68a1e4189eb21801c9b07442f9
+短ID:a363b33
+
+长短ID功能一致，也叫commit ID，git 通过哈希算法自动计算出来
+commit ID 在一个仓库里是唯一的，可以直接用commit ID与ai交流
