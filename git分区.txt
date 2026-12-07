@@ -1,0 +1,10 @@
+git分区有
+working Directory(工作区)->->暂存区(这步一般省略)->local Repository(本地仓库)
+->Remote Repository(远端仓库,如GitHub这类网站)
+
+在GitHub通过git clone 克隆保存远端仓库到本地，用git push推送本地到远端仓库
+
+用过git clone把远端仓库克隆到本地仓库后，后续可以用git pull把远端仓库的更新克隆到本地
+仓库，这样关注的博主更新后不需要重新git clone就能把更新内容加入到本地仓库
+
+
